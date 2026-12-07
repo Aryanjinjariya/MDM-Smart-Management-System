@@ -21,7 +21,7 @@ import { useDispatch, useSelector } from 'react-redux'
 import { toast } from 'react-toastify'
 
 import Button from '../../components/common/Button'
-import Input from '../../components/common/input'
+import Input from '../../components/common/Input'
 import { logoutUser } from '../../features/auth/authSlice'
 
 const Setting = () => {

@@ -4,7 +4,7 @@ import { useDispatch, useSelector } from 'react-redux'
 import { Link, useNavigate } from 'react-router-dom'
 
 import Button from '../../components/common/Button'
-import Input from '../../components/common/input'
+import Input from '../../components/common/Input'
 import { clearAuthError, loginUser } from '../../features/auth/authSlice'
 
 export default function Login() {
