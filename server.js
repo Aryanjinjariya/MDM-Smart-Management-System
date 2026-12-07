@@ -23,12 +23,12 @@ app.use(express.json())
 app.use(express.urlencoded({ extended: true }))
 
 // API routes
-app.use('/api/auth', require('./routes/api/auth'))
-app.use('/api/school', require('./routes/api/school'))
-app.use('/api/stock', require('./routes/api/stock'))
-app.use('/api/dailyentry', require('./routes/api/dailyentry'))
-app.use('/api/foodrate', require('./routes/api/foodrate'))
-app.use('/api/report', require('./routes/api/report'))
+app.use('/api/auth', require('./api/auth'))
+app.use('/api/school', require('./api/school'))
+app.use('/api/stock', require('./api/stock'))
+app.use('/api/dailyentry', require('./api/dailyentry'))
+app.use('/api/foodrate', require('./api/foodrate'))
+app.use('/api/report', require('./api/report'))
 
 const PORT = process.env.PORT || 4000
 
