@@ -1,7 +1,9 @@
 import axios from 'axios'
 
 const API = axios.create({
-	baseURL: import.meta.env.VITE_API_URL || 'http://localhost:4000/api',
+	baseURL:
+		import.meta.env.VITE_API_URL ||
+		'https://mdm-smart-management-system.onrender.com/api',
 	timeout: 30000,
 	headers: {
 		'Content-Type': 'application/json'
