@@ -1,16 +1,19 @@
 const mongoose = require('mongoose')
 const config = require('config')
-const db = config.get('mongoURI')
 
 const connectDB = async () => {
-	try {
-		await mongoose.connect(db)
+	const db = config.get('mongoURI')
 
-		console.log('MongoDB connected')
-	} catch (err) {
-		console.error(err.message)
-		// Exit process with failure
-		process.exit(1)
+	try {
+		await mongoose.connect(db, {
+			serverSelectionTimeoutMS: 10000
+		})
+
+		console.log('MongoDB connected successfully')
+		return mongoose.connection
+	} catch (error) {
+		console.error('MongoDB connection failed:', error.message)
+		throw error
 	}
 }
 

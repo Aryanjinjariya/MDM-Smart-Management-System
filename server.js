@@ -1,8 +1,11 @@
 const express = require('express')
 const connectDB = require('./config/db')
 const cors = require('cors')
+const compression = require('compression')
 
 const app = express()
+
+app.use(compression())
 
 // Connect MongoDB
 connectDB()
