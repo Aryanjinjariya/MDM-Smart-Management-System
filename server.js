@@ -11,7 +11,7 @@ app.use(
 	cors({
 		origin: [
 			'http://localhost:5173',
-			'https://mdm-smart-management-system.vercel.app'
+			'https://mdm-smart-management-system.vercel.app/'
 		],
 		credentials: true,
 		methods: ['GET', 'POST', 'PUT', 'PATCH', 'DELETE', 'OPTIONS'],
