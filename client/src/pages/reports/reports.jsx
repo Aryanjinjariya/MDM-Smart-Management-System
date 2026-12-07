@@ -16,7 +16,7 @@ import {
 	fetchDailyRangeReport,
 	fetchStockReport
 } from '../../features/reports/reportsSlice'
-import WebPageReport from './report/webPageReport'
+import WebPageReport from './report/WebPageReport'
 
 // cspell:ignore chana balvatika
 

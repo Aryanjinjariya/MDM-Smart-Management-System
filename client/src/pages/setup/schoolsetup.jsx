@@ -11,8 +11,8 @@ import { useDispatch, useSelector } from 'react-redux'
 import { useNavigate } from 'react-router-dom'
 
 import Button from '../../components/common/Button'
-import Input from '../../components/common/input'
-import { setupSchool } from '../../features/school/schoolslice'
+import Input from '../../components/common/Input'
+import { setupSchool } from '../../features/school/schoolSlice'
 
 export default function SchoolSetup() {
 	const dispatch = useDispatch()

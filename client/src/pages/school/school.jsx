@@ -20,7 +20,7 @@ import { useEffect, useState } from 'react'
 import { useDispatch, useSelector } from 'react-redux'
 import { toast } from 'react-toastify'
 
-import { fetchSchool, updateSchool } from '../../features/school/schoolslice'
+import { fetchSchool, updateSchool } from '../../features/school/schoolSlice'
 
 export default function School() {
 	const dispatch = useDispatch()
