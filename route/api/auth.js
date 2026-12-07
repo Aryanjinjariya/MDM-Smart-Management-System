@@ -40,15 +40,9 @@ router.post('/register', async (req, res) => {
 			}
 		}
 
-		jwt.sign(
-			payload,
-			config.get('jwtSecret'),
-			{ expiresIn: '1h' },
-			(err, token) => {
-				if (err) throw err
-				res.json({ token })
-			}
-		)
+		const token = jwt.sign({ user: { id: user.id } }, process.env.JWT_SECRET, {
+			expiresIn: '1h'
+		})
 	} catch (err) {
 		res.status(500).json({ error: err.message })
 	}

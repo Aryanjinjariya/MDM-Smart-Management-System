@@ -1,5 +1,6 @@
 const jwt = require('jsonwebtoken')
 const config = require('config')
+
 const User = require('../models/User')
 
 module.exports = async function (req, res, next) {
@@ -10,7 +11,10 @@ module.exports = async function (req, res, next) {
 	}
 
 	try {
-		const decoded = jwt.verify(token, config.get('jwtSecret'))
+		const jwtSecret =
+			process.env.JWT_SECRET || require('config').get('jwtSecret')
+
+		const decoded = jwt.verify(token, jwtSecret)
 
 		// 🔥 Fetch full user from DB
 		const user = await User.findById(decoded.user.id)
