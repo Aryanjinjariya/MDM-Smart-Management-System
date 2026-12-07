@@ -1,19 +1,16 @@
 const mongoose = require('mongoose')
+const config = require('config')
+const db = config.get('mongoURI')
 
 const connectDB = async () => {
 	try {
-		const mongoURI = process.env.MONGO_URI
+		await mongoose.connect(db)
 
-		if (!mongoURI) {
-			throw new Error('MONGO_URI is not configured')
-		}
-
-		await mongoose.connect(mongoURI)
-
-		console.log('MongoDB connected successfully')
-	} catch (error) {
-		console.error('MongoDB connection failed:', error.message)
-		throw error
+		console.log('MongoDB connected')
+	} catch (err) {
+		console.error(err.message)
+		// Exit process with failure
+		process.exit(1)
 	}
 }
 

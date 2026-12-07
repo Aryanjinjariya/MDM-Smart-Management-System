@@ -1,4 +1,6 @@
-{
-	"port": 4000,
-      "jwtSecret":"your_super_secret_key"
+
+
+    "mongoURI":"mongodb+srv://aryan13:aryan1234@cluster0.nid9fkp.mongodb.net/?appName=Cluster0", 
+    "jwtSecret":"your_super_secret_key"
+
 }
