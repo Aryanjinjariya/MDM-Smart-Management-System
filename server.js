@@ -10,7 +10,15 @@ connectDB()
 // Middleware
 
 // Enable CORS
-app.use(cors())
+app.use(
+	cors({
+		origin: [
+			'http://localhost:5173',
+			'https://mdm-smart-management-system.vercel.app'
+		],
+		credentials: true
+	})
+)
 
 // Body Parser (VERY IMPORTANT)
 app.use(express.json())
